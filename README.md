@@ -15,7 +15,7 @@
 - **💻 Apps**
     - [Xolors](https://github.com/intensed-dev/xolors), a web app to find color names, get inspired by new colors or calculate colord with over 30,000 names.
 
-- **🌐 Web Apps**
+<!-- - **🌐 Web Apps**
     - [Modfolio](https://github.com/creeperkatze/modfolio), a fast, beautiful and consistent embed generator for all kinds of content on Minecraft modding platforms!
 
 - **💬 Discord Bots**
@@ -42,4 +42,4 @@
 
 ## 🐱 Check out
 
-- My new website soon™.
+- My new website soon™. --> 
